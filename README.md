@@ -15,7 +15,7 @@ My day job is helping people adopt new tools. I've worked with Cisco as a contra
 - [**Pedal**](https://freethepedal.com): a free indoor cycling web app. It controls a smart trainer over Bluetooth and uploads rides to Strava. Built with AI, more than 300 pull requests, each one tested and signed off by me. Code is private for now.
 - [**oldmac-imessage**](https://github.com/jbouchey/oldmac-imessage): iMessage on Linux, using an old Mac as the bridge over SSH. One Python file, nothing to install on the Mac, plus a desktop bar widget.
 - [**Joe's Arcade**](https://bouchey.dev/games/): small browser games in three.js, made for fun · [code](https://github.com/jbouchey/arcade)
-- [**TrailTracker**](https://github.com/jbouchey/fitness-tracker): a Strava-style fitness dashboard, my first project with Claude Code · [live](https://trailtracker.bouchey.dev)
+- [**TrailTracker**](https://github.com/jbouchey/fitness-tracker): a Strava-style fitness dashboard, my first vibe-coded experiment. No longer running; the code is here.
 - [**sierradegroff.com**](https://sierradegroff.com): an athlete's sponsor site, for a real client. DevOps and hosting with AI tooling.
 - [**Asteroids**](https://github.com/jbouchey/Asteroids): a Python game, written without AI · [play it in the browser](https://jbouchey.github.io/Asteroids-web/)
 
